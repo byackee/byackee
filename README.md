@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1>Hi, I'm Anariel (<code>@byackee</code>) 👋</h1>
+<h1>Hi, I'm Byackee (<code>@byackee</code>) 👋</h1>
 
 <p>
   Open-source builder · Multi-agent AI tooling &amp; Homey Pro / MQTT smart-home apps
